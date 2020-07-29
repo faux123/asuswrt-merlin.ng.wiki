@@ -1,6 +1,7 @@
 to enable ZRAM SWAP, add the following snippet to post-mount script under /jffs/scripts/ foler
 
-`if [ -f "/sys/block/zram0/comp_algorithm" ]; then
+`
+if [ -f "/sys/block/zram0/comp_algorithm" ]; then
 
         logger -t "post-mount" "zram block device available"
         # use lz4 for faster comp/decomp
@@ -21,4 +22,5 @@ to enable ZRAM SWAP, add the following snippet to post-mount script under /jffs/
         logger -t "post-mount" "added zram swap"
 fi
 
-echo 1 > /proc/sys/vm/swappiness #set swappiness to 1`
+echo 1 > /proc/sys/vm/swappiness #set swappiness to 1
+`
