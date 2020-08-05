@@ -47,5 +47,4 @@ sys	0m 0.18s
 As observed above, software based are WAY faster than hardware based.  Also as observed user(space) vs sys (kernel space / hardware) time, the software based versions spent all its time in userspace, where as the hardware based version spent most its time in kernel space.
 
 At this moment, at least with BCM4906/8 processors and current the kernel architecture for crypto blocks, 
-
-It's not ideal to enable HW-Assisted for RT-AC86U! :(
+it's not ideal to enable HW-Assisted for RT-AC86U! :(
