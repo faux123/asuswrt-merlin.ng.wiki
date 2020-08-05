@@ -22,5 +22,6 @@ if [ -f "/sys/block/zram0/comp_algorithm" ]; then
         logger -t "post-mount" "added zram swap"
 fi
 
-echo 1 > /proc/sys/vm/swappiness #set swappiness to 1
+#yes, max swappiness to take advantage of RAM based swap
+echo 100 > /proc/sys/vm/swappiness #set swappiness to 100
 ```
